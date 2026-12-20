@@ -24,3 +24,42 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.parameters-panel {
+  scrollbar-width: thin;
+  scrollbar-color: #d4d4d8 transparent;
+}
+
+.parameters-panel::-webkit-scrollbar {
+  width: 10px;
+}
+
+.parameters-panel::-webkit-scrollbar-track {
+  background: transparent;
+  margin-block: 12px;
+}
+
+.parameters-panel::-webkit-scrollbar-thumb {
+  background-color: #d4d4d8;
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+
+.parameters-panel::-webkit-scrollbar-thumb:hover {
+  background-color: #a1a1aa;
+}
+
+@media (prefers-color-scheme: dark) {
+  .parameters-panel {
+    scrollbar-color: #3f3f46 transparent;
+  }
+
+  .parameters-panel::-webkit-scrollbar-thumb {
+    background-color: #3f3f46;
+  }
+
+  .parameters-panel::-webkit-scrollbar-thumb:hover {
+    background-color: #71717a;
+  }
+}

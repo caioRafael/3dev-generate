@@ -1,0 +1,44 @@
+{
+  "name": "Suporte",
+  "description": "Suporte em L para apoiar objetos",
+  "parameters": [
+    {
+      "name": "largura",
+      "type": "number",
+      "default": 60,
+      "min": 20,
+      "max": 140,
+      "step": 1
+    },
+    {
+      "name": "profundidade",
+      "type": "number",
+      "default": 50,
+      "min": 20,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "name": "altura",
+      "type": "number",
+      "default": 45,
+      "min": 15,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "name": "espessura",
+      "type": "number",
+      "default": 4,
+      "min": 2,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "name": "cor",
+      "type": "color",
+      "default": "green",
+      "options": ["red", "blue", "green", "yellow", "white"]
+    }
+  ]
+}

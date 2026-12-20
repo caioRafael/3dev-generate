@@ -1,0 +1,35 @@
+{
+  "name": "Imagem",
+  "description": "Sólido extrudado a partir de uma imagem vetorizada",
+  "parameters": [
+    {
+      "name": "imagem",
+      "type": "image",
+      "default": ""
+    },
+    {
+      "name": "largura",
+      "type": "number",
+      "default": 80,
+      "min": 20,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "name": "espessura",
+      "type": "number",
+      "default": 3,
+      "min": 0.6,
+      "max": 20,
+      "step": 0.2
+    },
+    {
+      "name": "cores",
+      "type": "number",
+      "default": 6,
+      "min": 2,
+      "max": 16,
+      "step": 1
+    }
+  ]
+}

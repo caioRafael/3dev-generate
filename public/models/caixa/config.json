@@ -1,0 +1,44 @@
+{
+  "name": "Caixa",
+  "description": "Caixa aberta com parede regulável",
+  "parameters": [
+    {
+      "name": "largura",
+      "type": "number",
+      "default": 40,
+      "min": 20,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "name": "profundidade",
+      "type": "number",
+      "default": 30,
+      "min": 20,
+      "max": 120,
+      "step": 1
+    },
+    {
+      "name": "altura",
+      "type": "number",
+      "default": 20,
+      "min": 8,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "name": "espessura",
+      "type": "number",
+      "default": 2,
+      "min": 1,
+      "max": 8,
+      "step": 0.5
+    },
+    {
+      "name": "cor",
+      "type": "color",
+      "default": "red",
+      "options": ["red", "blue", "green", "yellow", "white"]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Chaveiro",
+  "description": "Chaveiro com furo e texto em relevo",
+  "parameters": [
+    {
+      "name": "texto",
+      "type": "text",
+      "default": "CASA",
+      "maxLength": 12
+    },
+    {
+      "name": "largura",
+      "type": "number",
+      "default": 70,
+      "min": 40,
+      "max": 140,
+      "step": 1
+    },
+    {
+      "name": "altura",
+      "type": "number",
+      "default": 28,
+      "min": 18,
+      "max": 50,
+      "step": 1
+    },
+    {
+      "name": "espessura",
+      "type": "number",
+      "default": 3,
+      "min": 1.5,
+      "max": 8,
+      "step": 0.5
+    },
+    {
+      "name": "relevo",
+      "type": "number",
+      "default": 1,
+      "min": 0.4,
+      "max": 3,
+      "step": 0.2
+    },
+    {
+      "name": "tamanho",
+      "type": "number",
+      "default": 8,
+      "min": 4,
+      "max": 18,
+      "step": 1
+    },
+    {
+      "name": "furo",
+      "type": "number",
+      "default": 5,
+      "min": 3,
+      "max": 10,
+      "step": 0.5
+    },
+    {
+      "name": "cor",
+      "type": "color",
+      "default": "blue",
+      "options": ["red", "blue", "green", "yellow", "white"]
+    },
+    {
+      "name": "cor_texto",
+      "type": "color",
+      "default": "white",
+      "options": ["red", "blue", "green", "yellow", "white"]
+    }
+  ]
+}

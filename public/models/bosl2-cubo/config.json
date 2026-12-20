@@ -1,0 +1,28 @@
+{
+  "name": "Cubo BOSL2",
+  "description": "Cubo com arestas arredondadas usando BOSL2",
+  "parameters": [
+    {
+      "name": "tamanho",
+      "type": "number",
+      "default": 30,
+      "min": 10,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "name": "arredondamento",
+      "type": "number",
+      "default": 4,
+      "min": 0,
+      "max": 12,
+      "step": 0.5
+    },
+    {
+      "name": "cor",
+      "type": "color",
+      "default": "blue",
+      "options": ["red", "blue", "green", "yellow", "white"]
+    }
+  ]
+}
